@@ -2,7 +2,6 @@
 
 This project is an implementation of classical computer vision techniques to detect a moving object (a ball) in a sequence of frames, track its center, plot its trajectory, and generate a slow-motion video of the tracking process. 
 
-This project was developed as **Assignment #4** for the Image Processing course. It strictly adheres to classical image processing methods and **does not use any Machine Learning (ML) algorithms**.
 
 ## ✨ Features
 
